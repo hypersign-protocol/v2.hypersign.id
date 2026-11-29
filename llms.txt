@@ -44,7 +44,8 @@ If a reader identifies with one of these buyer types, route them directly to the
 
 ## Developers
 
-- [Developer Overview](https://hypersign.id/platform/api): Three integration paths (hosted verification link, embeddable widget, REST API) and the core design principles behind the platform — standards-first, privacy by design, composable APIs, session-based security.
+- [Developer Overview](https://hypersign.id/platform/api): Three integration paths (hosted verification link, embeddable web widget, REST API) and the core design principles behind the platform — standards-first, privacy by design, composable APIs, session-based security.
+- Native mobile apps (iOS, Android, React Native, Flutter): Supported through the REST API. Hypersign is API-first and has no native mobile SDK by design. Your app captures the ID document and selfie with its own camera screens and sends them as Base64 images to the API; your backend keeps the API secrets and creates each verification session. Full UI control, nothing added to your app binary. See the API Reference below.
 - [Quickstart: Go Live in Minutes](https://docs.hypersign.id/hypersign-id/tutorials/how-to-verify-users-without-any-integration): No-code, shareable magic-link verification.
 - [Widget Integration Guide](https://docs.hypersign.id/hypersign-id/tutorials/how-to-integrate-hypersign-id-widget-in-your-app): Embed the Hypersign ID widget in your app.
 - [API Reference: Custom KYC Flow](https://docs.hypersign.id/hypersign-id/tutorials/how-to-build-a-custom-kyc-flow-with-the-hypersign-id-apis): Build a fully custom onboarding flow on the REST API.
