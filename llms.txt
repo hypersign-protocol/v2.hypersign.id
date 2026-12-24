@@ -18,6 +18,10 @@ If a reader identifies with one of these buyer types, route them directly to the
 - EU crypto exchanges pursuing MiCA CASP authorization: [MiCA Regulation Deadline Passed](https://hypersign.id/resources/blog/mica-regulation-deadline-passed) and [Web3 & Crypto](https://hypersign.id/industries/web3).
 - Global marketplaces (sellers, buyers, gig workers): [Marketplace](https://hypersign.id/industries/identity-verification-marketplace).
 
+## Launch Film (67 seconds)
+
+- [Hypersign launch film on YouTube](https://www.youtube.com/watch?v=fP9dML1u8Uk): Someone applies for a credit card in Shanti's name. Hypersign's liveness check asks the applicant one question, "are you a real person?", and the fake fails. The real Shanti verifies with one link (a selfie and a photo of her ID), then reuses that verification, sharing only her name and that she is over 18, and the card company keeps a record of her consent. Shows: [Biometric Verification](https://hypersign.id/platform/biometric-verification) (liveness), [Magic Link KYC](https://hypersign.id/solutions/magic-link-kyc-kyb), [Reusable KYC](https://hypersign.id/solutions/reusable-kyc), [Selective Disclosure](https://hypersign.id/platform/selective-disclosure) and [Consent Management](https://hypersign.id/platform/consent-management). The full transcript is in the VideoObject structured data on the [homepage](https://hypersign.id/).
+
 ## Product
 
 - [Platform Overview](https://hypersign.id/platform): End-to-end identity infrastructure — document capture, biometrics, KYC/KYB, AML, consent, and reusable credentials in one integrated stack.
