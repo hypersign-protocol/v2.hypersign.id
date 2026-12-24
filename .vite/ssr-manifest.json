@@ -21,7 +21,7 @@
     "/assets/zkpass_logo-ClopES8a.js"
   ],
   "../../../../imports/Garden-CHTs90Z6.png": [
-    "/assets/HomePage-30Z3nOKi.js",
+    "/assets/HomePage-Dl5Z9rNh.js",
     "/assets/HomePage-DbUcPXky.css"
   ],
   "../../../../imports/How-it-works-ReusableKyc-V4.webp": [
@@ -31,7 +31,7 @@
     "/assets/How-it-works-reduce-pii-v2-CY5PvRl6.js"
   ],
   "../../../../imports/QuillAudits Logo-Full.png": [
-    "/assets/KYBPlatformPage-Bt50xLs7.js",
+    "/assets/KYBPlatformPage-CkLx3Oes.js",
     "/assets/KYBPlatformPage-DNwPQ9U1.css"
   ],
   "../../../../imports/cheqd-CKvL4BCh.png": [
@@ -44,16 +44,16 @@
     "/assets/zkpass_logo-ClopES8a.js"
   ],
   "../../../../imports/hypersign-launch-film-thumb.webp": [
-    "/assets/HomePage-30Z3nOKi.js",
+    "/assets/HomePage-Dl5Z9rNh.js",
     "/assets/HomePage-DbUcPXky.css"
   ],
   "../../../../imports/logo.png": [],
   "../../../../imports/mPerps.jpg": [
-    "/assets/PlatformPage-GUHTGHi_.js",
+    "/assets/PlatformPage-CwxaU7c8.js",
     "/assets/PlatformPage-DkCeuJMe.css"
   ],
   "../../../../imports/quillAudit-5yyue2b8.jpg": [
-    "/assets/HomePage-30Z3nOKi.js",
+    "/assets/HomePage-Dl5Z9rNh.js",
     "/assets/HomePage-DbUcPXky.css"
   ],
   "../../../../imports/zkpass_logo.jpg": [
@@ -4934,51 +4934,51 @@
   ],
   "src/App.vue?vue&type=script&setup=true&lang.ts": [],
   "src/components/about/FounderCard.vue": [
-    "/assets/AboutPage-CbCvcC2B.js",
+    "/assets/AboutPage-C0UVWVPg.js",
     "/assets/AboutPage-CKURdrZJ.css"
   ],
   "src/components/about/FounderCard.vue?vue&type=script&setup=true&lang.ts": [
-    "/assets/AboutPage-CbCvcC2B.js",
+    "/assets/AboutPage-C0UVWVPg.js",
     "/assets/AboutPage-CKURdrZJ.css"
   ],
   "src/components/about/FounderCard.vue?vue&type=style&index=0&scoped=6db99299&lang.css": [
-    "/assets/AboutPage-CbCvcC2B.js",
+    "/assets/AboutPage-C0UVWVPg.js",
     "/assets/AboutPage-CKURdrZJ.css"
   ],
   "src/components/about/TeamMemberCard.vue": [
-    "/assets/AboutPage-CbCvcC2B.js",
+    "/assets/AboutPage-C0UVWVPg.js",
     "/assets/AboutPage-CKURdrZJ.css"
   ],
   "src/components/about/TeamMemberCard.vue?vue&type=script&setup=true&lang.ts": [
-    "/assets/AboutPage-CbCvcC2B.js",
+    "/assets/AboutPage-C0UVWVPg.js",
     "/assets/AboutPage-CKURdrZJ.css"
   ],
   "src/components/about/TeamMemberCard.vue?vue&type=style&index=0&scoped=083c1ea2&lang.css": [
-    "/assets/AboutPage-CbCvcC2B.js",
+    "/assets/AboutPage-C0UVWVPg.js",
     "/assets/AboutPage-CKURdrZJ.css"
   ],
   "src/components/blog/RelatedBlogPosts.vue": [
-    "/assets/RelatedBlogPosts-DiuF8xUK.js",
+    "/assets/RelatedBlogPosts-BwQTRs6j.js",
     "/assets/RelatedBlogPosts-E0JxV16j.css"
   ],
   "src/components/blog/RelatedBlogPosts.vue?vue&type=script&setup=true&lang.ts": [
-    "/assets/RelatedBlogPosts-DiuF8xUK.js",
+    "/assets/RelatedBlogPosts-BwQTRs6j.js",
     "/assets/RelatedBlogPosts-E0JxV16j.css"
   ],
   "src/components/blog/RelatedBlogPosts.vue?vue&type=style&index=0&scoped=ce5d9f20&lang.css": [
-    "/assets/RelatedBlogPosts-DiuF8xUK.js",
+    "/assets/RelatedBlogPosts-BwQTRs6j.js",
     "/assets/RelatedBlogPosts-E0JxV16j.css"
   ],
   "src/components/case-studies/VerificationCard.vue": [
-    "/assets/CaseStudiesPage-WX3zeFlR.js",
+    "/assets/CaseStudiesPage-BXTvyoQ2.js",
     "/assets/CaseStudiesPage-BTQZ6Zlf.css"
   ],
   "src/components/case-studies/VerificationCard.vue?vue&type=script&setup=true&lang.ts": [
-    "/assets/CaseStudiesPage-WX3zeFlR.js",
+    "/assets/CaseStudiesPage-BXTvyoQ2.js",
     "/assets/CaseStudiesPage-BTQZ6Zlf.css"
   ],
   "src/components/case-studies/VerificationCard.vue?vue&type=style&index=0&scoped=af88388e&lang.css": [
-    "/assets/CaseStudiesPage-WX3zeFlR.js",
+    "/assets/CaseStudiesPage-BXTvyoQ2.js",
     "/assets/CaseStudiesPage-BTQZ6Zlf.css"
   ],
   "src/components/layout/AnnouncementBanner.vue?vue&type=script&setup=true&lang.ts": [],
@@ -4988,345 +4988,345 @@
   "src/components/layout/Footer.vue?vue&type=script&setup=true&lang.ts": [],
   "src/components/layout/Navbar.vue?vue&type=script&setup=true&lang.ts": [],
   "src/components/layout/ProductHuntBanner.vue": [
-    "/assets/ProductHuntBanner-C7TuhdUd.js",
+    "/assets/ProductHuntBanner-BLGa6mLx.js",
     "/assets/ProductHuntBanner-Xfb9h2dc.css"
   ],
   "src/components/layout/ProductHuntBanner.vue?vue&type=script&setup=true&lang.ts": [
-    "/assets/ProductHuntBanner-C7TuhdUd.js",
+    "/assets/ProductHuntBanner-BLGa6mLx.js",
     "/assets/ProductHuntBanner-Xfb9h2dc.css"
   ],
   "src/components/layout/ProductHuntBanner.vue?vue&type=style&index=0&scoped=1697d43e&lang.css": [
-    "/assets/ProductHuntBanner-C7TuhdUd.js",
+    "/assets/ProductHuntBanner-BLGa6mLx.js",
     "/assets/ProductHuntBanner-Xfb9h2dc.css"
   ],
   "src/components/solutions/SolutionPageLayout.vue": [
-    "/assets/SolutionPageLayout-Q_sTlZbK.js",
+    "/assets/SolutionPageLayout-VG9pcSWl.js",
     "/assets/SolutionPageLayout-SgbgbmlX.css"
   ],
   "src/components/solutions/SolutionPageLayout.vue?vue&type=script&setup=true&lang.ts": [
-    "/assets/SolutionPageLayout-Q_sTlZbK.js",
+    "/assets/SolutionPageLayout-VG9pcSWl.js",
     "/assets/SolutionPageLayout-SgbgbmlX.css"
   ],
   "src/components/solutions/SolutionPageLayout.vue?vue&type=style&index=0&scoped=d16d046a&lang.css": [
-    "/assets/SolutionPageLayout-Q_sTlZbK.js",
+    "/assets/SolutionPageLayout-VG9pcSWl.js",
     "/assets/SolutionPageLayout-SgbgbmlX.css"
   ],
   "src/content/blog/aadhaar-ovse-registration-guide.meta.ts": [
-    "/assets/blog-CAkG0Htt.js"
+    "/assets/blog-Dq41ab3-.js"
   ],
   "src/content/blog/aadhaar-ovse-registration-guide.vue": [
-    "/assets/aadhaar-ovse-registration-guide-Dy2iVlrI.js"
+    "/assets/aadhaar-ovse-registration-guide-LlpRhbSP.js"
   ],
   "src/content/blog/aadhaar-verification-api-pricing.meta.ts": [
-    "/assets/blog-CAkG0Htt.js"
+    "/assets/blog-Dq41ab3-.js"
   ],
   "src/content/blog/aadhaar-verification-api-pricing.vue": [
-    "/assets/aadhaar-verification-api-pricing-DHHPweOV.js"
+    "/assets/aadhaar-verification-api-pricing-DCvqzkKA.js"
   ],
   "src/content/blog/account-aggregator-license-dpdp-kyc-consent-gap.meta.ts": [
-    "/assets/blog-CAkG0Htt.js"
+    "/assets/blog-Dq41ab3-.js"
   ],
   "src/content/blog/account-aggregator-license-dpdp-kyc-consent-gap.vue": [
-    "/assets/account-aggregator-license-dpdp-kyc-consent-gap-Ccc3BIdQ.js"
+    "/assets/account-aggregator-license-dpdp-kyc-consent-gap-Buo8EcAI.js"
   ],
   "src/content/blog/aml-fraud-partner-checklist-hypersign.meta.ts": [
-    "/assets/blog-CAkG0Htt.js"
+    "/assets/blog-Dq41ab3-.js"
   ],
   "src/content/blog/aml-fraud-partner-checklist-hypersign.vue": [
-    "/assets/aml-fraud-partner-checklist-hypersign-CnPdVf5w.js"
+    "/assets/aml-fraud-partner-checklist-hypersign-DxHelON0.js"
   ],
   "src/content/blog/australian-digital-identity-bill-2024.meta.ts": [
-    "/assets/blog-CAkG0Htt.js"
+    "/assets/blog-Dq41ab3-.js"
   ],
   "src/content/blog/australian-digital-identity-bill-2024.vue": [
-    "/assets/australian-digital-identity-bill-2024-BfoV0fPd.js"
+    "/assets/australian-digital-identity-bill-2024-D-L9S5-u.js"
   ],
   "src/content/blog/best-aadhaar-verification-api-providers.meta.ts": [
-    "/assets/blog-CAkG0Htt.js"
+    "/assets/blog-Dq41ab3-.js"
   ],
   "src/content/blog/best-aadhaar-verification-api-providers.vue": [
-    "/assets/best-aadhaar-verification-api-providers-D-7IVVgM.js"
+    "/assets/best-aadhaar-verification-api-providers-CnZe1BzH.js"
   ],
   "src/content/blog/best-aml-screening-software-2026.meta.ts": [
-    "/assets/blog-CAkG0Htt.js"
+    "/assets/blog-Dq41ab3-.js"
   ],
   "src/content/blog/best-aml-screening-software-2026.vue": [
-    "/assets/best-aml-screening-software-2026-Dv5g5ZDd.js"
+    "/assets/best-aml-screening-software-2026-BZIk7cPE.js"
   ],
   "src/content/blog/best-biometric-verification-providers-2026.meta.ts": [
-    "/assets/blog-CAkG0Htt.js"
+    "/assets/blog-Dq41ab3-.js"
   ],
   "src/content/blog/best-biometric-verification-providers-2026.vue": [
-    "/assets/best-biometric-verification-providers-2026-D1ZRJw1z.js"
+    "/assets/best-biometric-verification-providers-2026-DJZRE-uC.js"
   ],
   "src/content/blog/best-identity-verification-providers-2026.meta.ts": [
-    "/assets/blog-CAkG0Htt.js"
+    "/assets/blog-Dq41ab3-.js"
   ],
   "src/content/blog/best-identity-verification-providers-2026.vue": [
-    "/assets/best-identity-verification-providers-2026-BcqNwY3X.js"
+    "/assets/best-identity-verification-providers-2026-CMUnMIPV.js"
   ],
   "src/content/blog/best-kyc-providers-2026.meta.ts": [
-    "/assets/blog-CAkG0Htt.js"
+    "/assets/blog-Dq41ab3-.js"
   ],
   "src/content/blog/best-kyc-providers-2026.vue": [
-    "/assets/best-kyc-providers-2026-DwXtjy57.js"
+    "/assets/best-kyc-providers-2026-BgjORjXT.js"
   ],
   "src/content/blog/best-kyc-providers-web3-2026.meta.ts": [
-    "/assets/blog-CAkG0Htt.js"
+    "/assets/blog-Dq41ab3-.js"
   ],
   "src/content/blog/best-kyc-providers-web3-2026.vue": [
-    "/assets/best-kyc-providers-web3-2026-BdjHMQ22.js"
+    "/assets/best-kyc-providers-web3-2026-B6ea6RFB.js"
   ],
   "src/content/blog/biometric-verification-zero-knowledge-proofs.meta.ts": [
-    "/assets/blog-CAkG0Htt.js"
+    "/assets/blog-Dq41ab3-.js"
   ],
   "src/content/blog/biometric-verification-zero-knowledge-proofs.vue": [
-    "/assets/biometric-verification-zero-knowledge-proofs-BoQFk_8B.js"
+    "/assets/biometric-verification-zero-knowledge-proofs-CvXa7eYs.js"
   ],
   "src/content/blog/ckyc-otp-stale-data-dpdp-problem.meta.ts": [
-    "/assets/blog-CAkG0Htt.js"
+    "/assets/blog-Dq41ab3-.js"
   ],
   "src/content/blog/ckyc-otp-stale-data-dpdp-problem.vue": [
-    "/assets/ckyc-otp-stale-data-dpdp-problem-oCOU8myZ.js"
+    "/assets/ckyc-otp-stale-data-dpdp-problem-BbE2L7MC.js"
   ],
   "src/content/blog/crypto-casino-kyc-aml.meta.ts": [
-    "/assets/blog-CAkG0Htt.js"
+    "/assets/blog-Dq41ab3-.js"
   ],
   "src/content/blog/crypto-casino-kyc-aml.vue": [
-    "/assets/crypto-casino-kyc-aml-vqFzKeQ7.js"
+    "/assets/crypto-casino-kyc-aml-bkKSZzz8.js"
   ],
   "src/content/blog/crypto-kyc-requirements-explained.meta.ts": [
-    "/assets/blog-CAkG0Htt.js"
+    "/assets/blog-Dq41ab3-.js"
   ],
   "src/content/blog/crypto-kyc-requirements-explained.vue": [
-    "/assets/crypto-kyc-requirements-explained-D5ZhmNZt.js"
+    "/assets/crypto-kyc-requirements-explained-BKnFn-qs.js"
   ],
   "src/content/blog/digio-alternatives-aadhaar-esign-kyc.meta.ts": [
-    "/assets/blog-CAkG0Htt.js"
+    "/assets/blog-Dq41ab3-.js"
   ],
   "src/content/blog/digio-alternatives-aadhaar-esign-kyc.vue": [
-    "/assets/digio-alternatives-aadhaar-esign-kyc-BhQId2My.js"
+    "/assets/digio-alternatives-aadhaar-esign-kyc-C6nyvpKr.js"
   ],
   "src/content/blog/dpdp-act-kyc-compliance-fintech.meta.ts": [
-    "/assets/blog-CAkG0Htt.js"
+    "/assets/blog-Dq41ab3-.js"
   ],
   "src/content/blog/dpdp-act-kyc-compliance-fintech.vue": [
-    "/assets/dpdp-act-kyc-compliance-fintech-B8eYbV8m.js"
+    "/assets/dpdp-act-kyc-compliance-fintech-CWa5a9CN.js"
   ],
   "src/content/blog/dpdp-consent-manager-vs-consent-platform-fintech.meta.ts": [
-    "/assets/blog-CAkG0Htt.js"
+    "/assets/blog-Dq41ab3-.js"
   ],
   "src/content/blog/dpdp-consent-manager-vs-consent-platform-fintech.vue": [
-    "/assets/dpdp-consent-manager-vs-consent-platform-fintech-CopxxfXN.js"
+    "/assets/dpdp-consent-manager-vs-consent-platform-fintech-IijLhkCa.js"
   ],
   "src/content/blog/eidas-2-0-kyc-stack-readiness.meta.ts": [
-    "/assets/blog-CAkG0Htt.js"
+    "/assets/blog-Dq41ab3-.js"
   ],
   "src/content/blog/eidas-2-0-kyc-stack-readiness.vue": [
-    "/assets/eidas-2-0-kyc-stack-readiness-C1IhWQHi.js"
+    "/assets/eidas-2-0-kyc-stack-readiness-B-st5PHS.js"
   ],
   "src/content/blog/eudi-wallet-relying-party-registration.meta.ts": [
-    "/assets/blog-CAkG0Htt.js"
+    "/assets/blog-Dq41ab3-.js"
   ],
   "src/content/blog/eudi-wallet-relying-party-registration.vue": [
-    "/assets/eudi-wallet-relying-party-registration-Dg3S6cr2.js"
+    "/assets/eudi-wallet-relying-party-registration-B6XSZGN6.js"
   ],
   "src/content/blog/fincen-verifiable-digital-credentials-cip.meta.ts": [
-    "/assets/blog-CAkG0Htt.js"
+    "/assets/blog-Dq41ab3-.js"
   ],
   "src/content/blog/fincen-verifiable-digital-credentials-cip.vue": [
-    "/assets/fincen-verifiable-digital-credentials-cip-DDdVmx8l.js"
+    "/assets/fincen-verifiable-digital-credentials-cip-CRLXoPAk.js"
   ],
   "src/content/blog/fractal-id-data-breach-kyc-lessons.meta.ts": [
-    "/assets/blog-CAkG0Htt.js"
+    "/assets/blog-Dq41ab3-.js"
   ],
   "src/content/blog/fractal-id-data-breach-kyc-lessons.vue": [
-    "/assets/fractal-id-data-breach-kyc-lessons-CcQ1B-Sa.js"
+    "/assets/fractal-id-data-breach-kyc-lessons-DX3-WY5G.js"
   ],
   "src/content/blog/gdpr-identity-verification-kyc-compliance.meta.ts": [
-    "/assets/blog-CAkG0Htt.js"
+    "/assets/blog-Dq41ab3-.js"
   ],
   "src/content/blog/gdpr-identity-verification-kyc-compliance.vue": [
-    "/assets/gdpr-identity-verification-kyc-compliance-CtqT051N.js"
+    "/assets/gdpr-identity-verification-kyc-compliance-RVywXfcU.js"
   ],
   "src/content/blog/hyperverge-pricing-india-2026.meta.ts": [
-    "/assets/blog-CAkG0Htt.js"
+    "/assets/blog-Dq41ab3-.js"
   ],
   "src/content/blog/hyperverge-pricing-india-2026.vue": [
-    "/assets/hyperverge-pricing-india-2026-Cb7VbvLv.js"
+    "/assets/hyperverge-pricing-india-2026-Hp441Um3.js"
   ],
   "src/content/blog/idfy-alternatives-dpdp-kyc.meta.ts": [
-    "/assets/blog-CAkG0Htt.js"
+    "/assets/blog-Dq41ab3-.js"
   ],
   "src/content/blog/idfy-alternatives-dpdp-kyc.vue": [
-    "/assets/idfy-alternatives-dpdp-kyc-B4abKbPF.js"
+    "/assets/idfy-alternatives-dpdp-kyc-Bh4wtaBz.js"
   ],
   "src/content/blog/jukshio-alternatives-video-kyc-india.meta.ts": [
-    "/assets/blog-CAkG0Htt.js"
+    "/assets/blog-Dq41ab3-.js"
   ],
   "src/content/blog/jukshio-alternatives-video-kyc-india.vue": [
-    "/assets/jukshio-alternatives-video-kyc-india-BF3vFmtJ.js"
+    "/assets/jukshio-alternatives-video-kyc-india-jIR674Zz.js"
   ],
   "src/content/blog/jumio-pricing-india-2026.meta.ts": [
-    "/assets/blog-CAkG0Htt.js"
+    "/assets/blog-Dq41ab3-.js"
   ],
   "src/content/blog/jumio-pricing-india-2026.vue": [
-    "/assets/jumio-pricing-india-2026-CB3cDAlY.js"
+    "/assets/jumio-pricing-india-2026-CieC6KMU.js"
   ],
   "src/content/blog/kyb-onboarding-guide.meta.ts": [
-    "/assets/blog-CAkG0Htt.js"
+    "/assets/blog-Dq41ab3-.js"
   ],
   "src/content/blog/kyb-onboarding-guide.vue": [
-    "/assets/kyb-onboarding-guide-D4XIK5hs.js"
+    "/assets/kyb-onboarding-guide-C3ENEVYb.js"
   ],
   "src/content/blog/kyc-for-blockchain-validators.meta.ts": [
-    "/assets/blog-CAkG0Htt.js"
+    "/assets/blog-Dq41ab3-.js"
   ],
   "src/content/blog/kyc-for-blockchain-validators.vue": [
-    "/assets/kyc-for-blockchain-validators-BglOccBA.js"
+    "/assets/kyc-for-blockchain-validators-BTMBzWBp.js"
   ],
   "src/content/blog/kyc-is-becoming-infrastructure.meta.ts": [
-    "/assets/blog-CAkG0Htt.js"
+    "/assets/blog-Dq41ab3-.js"
   ],
   "src/content/blog/kyc-is-becoming-infrastructure.vue": [
-    "/assets/kyc-is-becoming-infrastructure-CAVWJatJ.js"
+    "/assets/kyc-is-becoming-infrastructure-CAp-69Vp.js"
   ],
   "src/content/blog/kyc-verification-process-explained.meta.ts": [
-    "/assets/blog-CAkG0Htt.js"
+    "/assets/blog-Dq41ab3-.js"
   ],
   "src/content/blog/kyc-verification-process-explained.vue": [
-    "/assets/kyc-verification-process-explained-DcoOF2Yz.js"
+    "/assets/kyc-verification-process-explained-LoCPgMRi.js"
   ],
   "src/content/blog/liveness-deepfakes-2025.meta.ts": [
-    "/assets/blog-CAkG0Htt.js"
+    "/assets/blog-Dq41ab3-.js"
   ],
   "src/content/blog/liveness-deepfakes-2025.vue": [
-    "/assets/liveness-deepfakes-2025-CNUQ77kS.js"
+    "/assets/liveness-deepfakes-2025-VNkd_W3f.js"
   ],
   "src/content/blog/machine-readable-zone-mrz.meta.ts": [
-    "/assets/blog-CAkG0Htt.js"
+    "/assets/blog-Dq41ab3-.js"
   ],
   "src/content/blog/machine-readable-zone-mrz.vue": [
-    "/assets/machine-readable-zone-mrz-CnFxi0Av.js"
+    "/assets/machine-readable-zone-mrz-zLDZHLzC.js"
   ],
   "src/content/blog/mica-regulation-deadline-passed.meta.ts": [
-    "/assets/blog-CAkG0Htt.js"
+    "/assets/blog-Dq41ab3-.js"
   ],
   "src/content/blog/mica-regulation-deadline-passed.vue": [
-    "/assets/mica-regulation-deadline-passed-BqvaT0PP.js"
+    "/assets/mica-regulation-deadline-passed-Cey08AGb.js"
   ],
   "src/content/blog/on-chain-kyc-nibiru-chain.meta.ts": [
-    "/assets/blog-CAkG0Htt.js"
+    "/assets/blog-Dq41ab3-.js"
   ],
   "src/content/blog/on-chain-kyc-nibiru-chain.vue": [
-    "/assets/on-chain-kyc-nibiru-chain-DZ3DjyAH.js"
+    "/assets/on-chain-kyc-nibiru-chain-DMDNOxNA.js"
   ],
   "src/content/blog/onfido-pricing-alternatives-dpdp-kyc.meta.ts": [
-    "/assets/blog-CAkG0Htt.js"
+    "/assets/blog-Dq41ab3-.js"
   ],
   "src/content/blog/onfido-pricing-alternatives-dpdp-kyc.vue": [
-    "/assets/onfido-pricing-alternatives-dpdp-kyc-C1XkCycL.js"
+    "/assets/onfido-pricing-alternatives-dpdp-kyc-DCKzyg2X.js"
   ],
   "src/content/blog/openid-foundation-mdl-verifiable-credentials-kyc.meta.ts": [
-    "/assets/blog-CAkG0Htt.js"
+    "/assets/blog-Dq41ab3-.js"
   ],
   "src/content/blog/openid-foundation-mdl-verifiable-credentials-kyc.vue": [
-    "/assets/openid-foundation-mdl-verifiable-credentials-kyc-CvCdWhZ3.js"
+    "/assets/openid-foundation-mdl-verifiable-credentials-kyc-B-MlgBI3.js"
   ],
   "src/content/blog/persona-alternatives-web3-defi-kyc.meta.ts": [
-    "/assets/blog-CAkG0Htt.js"
+    "/assets/blog-Dq41ab3-.js"
   ],
   "src/content/blog/persona-alternatives-web3-defi-kyc.vue": [
-    "/assets/persona-alternatives-web3-defi-kyc-CQa9C1Du.js"
+    "/assets/persona-alternatives-web3-defi-kyc-Cc0qgdxL.js"
   ],
   "src/content/blog/persona-pricing-2026.meta.ts": [
-    "/assets/blog-CAkG0Htt.js"
+    "/assets/blog-Dq41ab3-.js"
   ],
   "src/content/blog/persona-pricing-2026.vue": [
-    "/assets/persona-pricing-2026-CJjROb8s.js"
+    "/assets/persona-pricing-2026-C5zKttiI.js"
   ],
   "src/content/blog/reduce-pii-liability-indian-event-companies.meta.ts": [
-    "/assets/blog-CAkG0Htt.js"
+    "/assets/blog-Dq41ab3-.js"
   ],
   "src/content/blog/reduce-pii-liability-indian-event-companies.vue": [
-    "/assets/reduce-pii-liability-indian-event-companies-DiVd_A12.js"
+    "/assets/reduce-pii-liability-indian-event-companies-D30fVL31.js"
   ],
   "src/content/blog/reusable-kyc-future.meta.ts": [
-    "/assets/blog-CAkG0Htt.js"
+    "/assets/blog-Dq41ab3-.js"
   ],
   "src/content/blog/reusable-kyc-future.vue": [
-    "/assets/reusable-kyc-future-lSp5RO_X.js"
+    "/assets/reusable-kyc-future-wFZUiUBb.js"
   ],
   "src/content/blog/sebi-nri-kyc-digital-onboarding-2026.meta.ts": [
-    "/assets/blog-CAkG0Htt.js"
+    "/assets/blog-Dq41ab3-.js"
   ],
   "src/content/blog/sebi-nri-kyc-digital-onboarding-2026.vue": [
-    "/assets/sebi-nri-kyc-digital-onboarding-2026-EtKTeBNY.js"
+    "/assets/sebi-nri-kyc-digital-onboarding-2026-CboQHQnj.js"
   ],
   "src/content/blog/socure-idnow-alternatives-india-expansion.meta.ts": [
-    "/assets/blog-CAkG0Htt.js"
+    "/assets/blog-Dq41ab3-.js"
   ],
   "src/content/blog/socure-idnow-alternatives-india-expansion.vue": [
-    "/assets/socure-idnow-alternatives-india-expansion-BXoNliks.js"
+    "/assets/socure-idnow-alternatives-india-expansion-BfnYh7Kg.js"
   ],
   "src/content/blog/sumsub-alternatives-dpdp-kyc.meta.ts": [
-    "/assets/blog-CAkG0Htt.js"
+    "/assets/blog-Dq41ab3-.js"
   ],
   "src/content/blog/sumsub-alternatives-dpdp-kyc.vue": [
-    "/assets/sumsub-alternatives-dpdp-kyc-C-4jt_vm.js"
+    "/assets/sumsub-alternatives-dpdp-kyc-Dq04IKci.js"
   ],
   "src/content/blog/sumsub-pricing-2026.meta.ts": [
-    "/assets/blog-CAkG0Htt.js"
+    "/assets/blog-Dq41ab3-.js"
   ],
   "src/content/blog/sumsub-pricing-2026.vue": [
-    "/assets/sumsub-pricing-2026-sCRjz-K4.js"
+    "/assets/sumsub-pricing-2026-DuaXAqGa.js"
   ],
   "src/content/blog/trulioo-alternatives-india-compliance.meta.ts": [
-    "/assets/blog-CAkG0Htt.js"
+    "/assets/blog-Dq41ab3-.js"
   ],
   "src/content/blog/trulioo-alternatives-india-compliance.vue": [
-    "/assets/trulioo-alternatives-india-compliance-BKlWp6yX.js"
+    "/assets/trulioo-alternatives-india-compliance-35YRtRDF.js"
   ],
   "src/content/blog/veriff-alternatives-web3-crypto-kyc.meta.ts": [
-    "/assets/blog-CAkG0Htt.js"
+    "/assets/blog-Dq41ab3-.js"
   ],
   "src/content/blog/veriff-alternatives-web3-crypto-kyc.vue": [
-    "/assets/veriff-alternatives-web3-crypto-kyc-DyozrhWW.js"
+    "/assets/veriff-alternatives-web3-crypto-kyc-B_7ViFMD.js"
   ],
   "src/content/blog/verifiable-credentials-zero-knowledge-proofs-explained.meta.ts": [
-    "/assets/blog-CAkG0Htt.js"
+    "/assets/blog-Dq41ab3-.js"
   ],
   "src/content/blog/verifiable-credentials-zero-knowledge-proofs-explained.vue": [
-    "/assets/verifiable-credentials-zero-knowledge-proofs-explained-BOVfvaII.js"
+    "/assets/verifiable-credentials-zero-knowledge-proofs-explained-D_0Qe2Cv.js"
   ],
   "src/content/blog/virtual-asset-service-provider-vasp.meta.ts": [
-    "/assets/blog-CAkG0Htt.js"
+    "/assets/blog-Dq41ab3-.js"
   ],
   "src/content/blog/virtual-asset-service-provider-vasp.vue": [
-    "/assets/virtual-asset-service-provider-vasp-_XU93wow.js"
+    "/assets/virtual-asset-service-provider-vasp-CH-WiS1u.js"
   ],
   "src/content/blog/what-is-kyb.meta.ts": [
-    "/assets/blog-CAkG0Htt.js"
+    "/assets/blog-Dq41ab3-.js"
   ],
   "src/content/blog/what-is-kyb.vue": [
-    "/assets/what-is-kyb-CE3tOoL-.js"
+    "/assets/what-is-kyb-CyiNglSb.js"
   ],
   "src/content/blog/white-label-identity-verification.meta.ts": [
-    "/assets/blog-CAkG0Htt.js"
+    "/assets/blog-Dq41ab3-.js"
   ],
   "src/content/blog/white-label-identity-verification.vue": [
-    "/assets/white-label-identity-verification-BBLanUwh.js"
+    "/assets/white-label-identity-verification-Vy7pQzJU.js"
   ],
   "src/content/blog/why-compliance-kills-early-stage-projects.meta.ts": [
-    "/assets/blog-CAkG0Htt.js"
+    "/assets/blog-Dq41ab3-.js"
   ],
   "src/content/blog/why-compliance-kills-early-stage-projects.vue": [
-    "/assets/why-compliance-kills-early-stage-projects-CmGEOxlp.js"
+    "/assets/why-compliance-kills-early-stage-projects-Db_b9uEk.js"
   ],
   "src/index.css": [],
   "src/lib/analytics.ts": [],
   "src/lib/blog.ts": [
-    "/assets/blog-CAkG0Htt.js"
+    "/assets/blog-Dq41ab3-.js"
   ],
   "src/lib/consent.ts": [],
   "src/lib/productHunt.ts": [],
@@ -5336,75 +5336,75 @@
   ],
   "src/main.ts": [],
   "src/pages/AboutPage.vue": [
-    "/assets/AboutPage-CbCvcC2B.js",
+    "/assets/AboutPage-C0UVWVPg.js",
     "/assets/AboutPage-CKURdrZJ.css"
   ],
   "src/pages/AboutPage.vue?vue&type=script&setup=true&lang.ts": [
-    "/assets/AboutPage-CbCvcC2B.js",
+    "/assets/AboutPage-C0UVWVPg.js",
     "/assets/AboutPage-CKURdrZJ.css"
   ],
   "src/pages/AboutPage.vue?vue&type=style&index=0&scoped=3c43c160&lang.css": [
-    "/assets/AboutPage-CbCvcC2B.js",
+    "/assets/AboutPage-C0UVWVPg.js",
     "/assets/AboutPage-CKURdrZJ.css"
   ],
   "src/pages/AlloyComparisonPage.vue": [
-    "/assets/AlloyComparisonPage-RhuSmetS.js",
+    "/assets/AlloyComparisonPage-ZQwjcMar.js",
     "/assets/AlloyComparisonPage-DUFW0E8_.css"
   ],
   "src/pages/AlloyComparisonPage.vue?vue&type=script&setup=true&lang.ts": [
-    "/assets/AlloyComparisonPage-RhuSmetS.js",
+    "/assets/AlloyComparisonPage-ZQwjcMar.js",
     "/assets/AlloyComparisonPage-DUFW0E8_.css"
   ],
   "src/pages/AlloyComparisonPage.vue?vue&type=style&index=0&scoped=3a805634&lang.css": [
-    "/assets/AlloyComparisonPage-RhuSmetS.js",
+    "/assets/AlloyComparisonPage-ZQwjcMar.js",
     "/assets/AlloyComparisonPage-DUFW0E8_.css"
   ],
   "src/pages/AmlScreeningPage.vue": [
-    "/assets/AmlScreeningPage-DSQKPVf4.js",
+    "/assets/AmlScreeningPage-u15fpxsS.js",
     "/assets/AmlScreeningPage-CKZ-P13v.css"
   ],
   "src/pages/AmlScreeningPage.vue?vue&type=script&setup=true&lang.ts": [
-    "/assets/AmlScreeningPage-DSQKPVf4.js",
+    "/assets/AmlScreeningPage-u15fpxsS.js",
     "/assets/AmlScreeningPage-CKZ-P13v.css"
   ],
   "src/pages/AmlScreeningPage.vue?vue&type=style&index=0&scoped=b087dce1&lang.css": [
-    "/assets/AmlScreeningPage-DSQKPVf4.js",
+    "/assets/AmlScreeningPage-u15fpxsS.js",
     "/assets/AmlScreeningPage-CKZ-P13v.css"
   ],
   "src/pages/BiometricVerificationPage.vue": [
-    "/assets/BiometricVerificationPage-Dtgwy5uo.js",
+    "/assets/BiometricVerificationPage-777pcHae.js",
     "/assets/BiometricVerificationPage-C8Xpr5HE.css"
   ],
   "src/pages/BiometricVerificationPage.vue?vue&type=script&setup=true&lang.ts": [
-    "/assets/BiometricVerificationPage-Dtgwy5uo.js",
+    "/assets/BiometricVerificationPage-777pcHae.js",
     "/assets/BiometricVerificationPage-C8Xpr5HE.css"
   ],
   "src/pages/BiometricVerificationPage.vue?vue&type=style&index=0&scoped=a863408a&lang.css": [
-    "/assets/BiometricVerificationPage-Dtgwy5uo.js",
+    "/assets/BiometricVerificationPage-777pcHae.js",
     "/assets/BiometricVerificationPage-C8Xpr5HE.css"
   ],
   "src/pages/BlogDetailPage.vue": [
-    "/assets/BlogDetailPage-g53IPAaC.js",
+    "/assets/BlogDetailPage-B-bs9Tzz.js",
     "/assets/BlogDetailPage-ReJmTt6B.css"
   ],
   "src/pages/BlogDetailPage.vue?vue&type=script&setup=true&lang.ts": [
-    "/assets/BlogDetailPage-g53IPAaC.js",
+    "/assets/BlogDetailPage-B-bs9Tzz.js",
     "/assets/BlogDetailPage-ReJmTt6B.css"
   ],
   "src/pages/BlogDetailPage.vue?vue&type=style&index=0&scoped=ef8ff1ec&lang.css": [
-    "/assets/BlogDetailPage-g53IPAaC.js",
+    "/assets/BlogDetailPage-B-bs9Tzz.js",
     "/assets/BlogDetailPage-ReJmTt6B.css"
   ],
   "src/pages/BlogHubPage.vue": [
-    "/assets/BlogHubPage-B4XddiCL.js",
+    "/assets/BlogHubPage-7yhrRNwk.js",
     "/assets/BlogHubPage-NhiYraNu.css"
   ],
   "src/pages/BlogHubPage.vue?vue&type=script&setup=true&lang.ts": [
-    "/assets/BlogHubPage-B4XddiCL.js",
+    "/assets/BlogHubPage-7yhrRNwk.js",
     "/assets/BlogHubPage-NhiYraNu.css"
   ],
   "src/pages/BlogHubPage.vue?vue&type=style&index=0&scoped=4a683e0d&lang.css": [
-    "/assets/BlogHubPage-B4XddiCL.js",
+    "/assets/BlogHubPage-7yhrRNwk.js",
     "/assets/BlogHubPage-NhiYraNu.css"
   ],
   "src/pages/BookDemoPage.vue": [
@@ -5414,291 +5414,291 @@
     "/assets/BookDemoPage-Dru6BFGd.js"
   ],
   "src/pages/BusinessTermsPage.vue": [
-    "/assets/BusinessTermsPage-DeDlJlz0.js",
+    "/assets/BusinessTermsPage-DEBKdPPK.js",
     "/assets/BusinessTermsPage-DzMUFUGn.css"
   ],
   "src/pages/BusinessTermsPage.vue?vue&type=script&setup=true&lang.ts": [
-    "/assets/BusinessTermsPage-DeDlJlz0.js",
+    "/assets/BusinessTermsPage-DEBKdPPK.js",
     "/assets/BusinessTermsPage-DzMUFUGn.css"
   ],
   "src/pages/BusinessTermsPage.vue?vue&type=style&index=0&scoped=35b73b03&lang.css": [
-    "/assets/BusinessTermsPage-DeDlJlz0.js",
+    "/assets/BusinessTermsPage-DEBKdPPK.js",
     "/assets/BusinessTermsPage-DzMUFUGn.css"
   ],
   "src/pages/CaseStudiesPage.vue": [
-    "/assets/CaseStudiesPage-WX3zeFlR.js",
+    "/assets/CaseStudiesPage-BXTvyoQ2.js",
     "/assets/CaseStudiesPage-BTQZ6Zlf.css"
   ],
   "src/pages/CaseStudiesPage.vue?vue&type=script&setup=true&lang.ts": [
-    "/assets/CaseStudiesPage-WX3zeFlR.js",
+    "/assets/CaseStudiesPage-BXTvyoQ2.js",
     "/assets/CaseStudiesPage-BTQZ6Zlf.css"
   ],
   "src/pages/CaseStudiesPage.vue?vue&type=style&index=0&scoped=5b98dbc6&lang.css": [
-    "/assets/CaseStudiesPage-WX3zeFlR.js",
+    "/assets/CaseStudiesPage-BXTvyoQ2.js",
     "/assets/CaseStudiesPage-BTQZ6Zlf.css"
   ],
   "src/pages/CaseStudyDetailPage.vue": [
-    "/assets/CaseStudyDetailPage-D7SeKuoT.js",
+    "/assets/CaseStudyDetailPage-CjaWYIYF.js",
     "/assets/CaseStudyDetailPage-DK9Gantp.css"
   ],
   "src/pages/CaseStudyDetailPage.vue?vue&type=script&setup=true&lang.ts": [
-    "/assets/CaseStudyDetailPage-D7SeKuoT.js",
+    "/assets/CaseStudyDetailPage-CjaWYIYF.js",
     "/assets/CaseStudyDetailPage-DK9Gantp.css"
   ],
   "src/pages/CaseStudyDetailPage.vue?vue&type=style&index=0&scoped=83b92c37&lang.css": [
-    "/assets/CaseStudyDetailPage-D7SeKuoT.js",
+    "/assets/CaseStudyDetailPage-CjaWYIYF.js",
     "/assets/CaseStudyDetailPage-DK9Gantp.css"
   ],
   "src/pages/CompassPage.vue": [
-    "/assets/CompassPage-BRMq0lCc.js",
+    "/assets/CompassPage-CCS_-rXU.js",
     "/assets/CompassPage-B8GUKRzF.css"
   ],
   "src/pages/CompassPage.vue?vue&type=script&setup=true&lang.ts": [
-    "/assets/CompassPage-BRMq0lCc.js",
+    "/assets/CompassPage-CCS_-rXU.js",
     "/assets/CompassPage-B8GUKRzF.css"
   ],
   "src/pages/CompassPage.vue?vue&type=style&index=0&scoped=8731c74a&lang.css": [
-    "/assets/CompassPage-BRMq0lCc.js",
+    "/assets/CompassPage-CCS_-rXU.js",
     "/assets/CompassPage-B8GUKRzF.css"
   ],
   "src/pages/ConsentManagementPage.vue": [
-    "/assets/ConsentManagementPage-BzbH0ABb.js",
+    "/assets/ConsentManagementPage-BwFUhitV.js",
     "/assets/ConsentManagementPage-DnzI-eem.css"
   ],
   "src/pages/ConsentManagementPage.vue?vue&type=script&setup=true&lang.ts": [
-    "/assets/ConsentManagementPage-BzbH0ABb.js",
+    "/assets/ConsentManagementPage-BwFUhitV.js",
     "/assets/ConsentManagementPage-DnzI-eem.css"
   ],
   "src/pages/ConsentManagementPage.vue?vue&type=style&index=0&scoped=6fe4e05f&lang.css": [
-    "/assets/ConsentManagementPage-BzbH0ABb.js",
+    "/assets/ConsentManagementPage-BwFUhitV.js",
     "/assets/ConsentManagementPage-DnzI-eem.css"
   ],
   "src/pages/CookiesPolicyPage.vue": [
-    "/assets/CookiesPolicyPage-a4Bud17B.js",
+    "/assets/CookiesPolicyPage-CB8k1DO9.js",
     "/assets/CookiesPolicyPage-B6VNoeID.css"
   ],
   "src/pages/CookiesPolicyPage.vue?vue&type=script&setup=true&lang.ts": [
-    "/assets/CookiesPolicyPage-a4Bud17B.js",
+    "/assets/CookiesPolicyPage-CB8k1DO9.js",
     "/assets/CookiesPolicyPage-B6VNoeID.css"
   ],
   "src/pages/CookiesPolicyPage.vue?vue&type=style&index=0&scoped=5a5432c2&lang.css": [
-    "/assets/CookiesPolicyPage-a4Bud17B.js",
+    "/assets/CookiesPolicyPage-CB8k1DO9.js",
     "/assets/CookiesPolicyPage-B6VNoeID.css"
   ],
   "src/pages/DecisionEnginePage.vue": [
-    "/assets/DecisionEnginePage-BuYeqXyp.js",
+    "/assets/DecisionEnginePage-Ir3yjIvA.js",
     "/assets/DecisionEnginePage-DuavYxoh.css"
   ],
   "src/pages/DecisionEnginePage.vue?vue&type=script&setup=true&lang.ts": [
-    "/assets/DecisionEnginePage-BuYeqXyp.js",
+    "/assets/DecisionEnginePage-Ir3yjIvA.js",
     "/assets/DecisionEnginePage-DuavYxoh.css"
   ],
   "src/pages/DecisionEnginePage.vue?vue&type=style&index=0&scoped=64bcb8b9&lang.css": [
-    "/assets/DecisionEnginePage-BuYeqXyp.js",
+    "/assets/DecisionEnginePage-Ir3yjIvA.js",
     "/assets/DecisionEnginePage-DuavYxoh.css"
   ],
   "src/pages/DeveloperPage.vue": [
-    "/assets/DeveloperPage--dow_nPF.js",
+    "/assets/DeveloperPage-B7DzFxZb.js",
     "/assets/DeveloperPage-DAZchyyR.css"
   ],
   "src/pages/DeveloperPage.vue?vue&type=script&setup=true&lang.ts": [
-    "/assets/DeveloperPage--dow_nPF.js",
+    "/assets/DeveloperPage-B7DzFxZb.js",
     "/assets/DeveloperPage-DAZchyyR.css"
   ],
   "src/pages/DeveloperPage.vue?vue&type=style&index=0&scoped=b11a6bad&lang.css": [
-    "/assets/DeveloperPage--dow_nPF.js",
+    "/assets/DeveloperPage-B7DzFxZb.js",
     "/assets/DeveloperPage-DAZchyyR.css"
   ],
   "src/pages/DiditComparisonPage.vue": [
-    "/assets/DiditComparisonPage-CwY0iDm1.js",
+    "/assets/DiditComparisonPage-CzVIEgCa.js",
     "/assets/DiditComparisonPage-6-ZGiy8r.css"
   ],
   "src/pages/DiditComparisonPage.vue?vue&type=script&setup=true&lang.ts": [
-    "/assets/DiditComparisonPage-CwY0iDm1.js",
+    "/assets/DiditComparisonPage-CzVIEgCa.js",
     "/assets/DiditComparisonPage-6-ZGiy8r.css"
   ],
   "src/pages/DiditComparisonPage.vue?vue&type=style&index=0&scoped=011caa3b&lang.css": [
-    "/assets/DiditComparisonPage-CwY0iDm1.js",
+    "/assets/DiditComparisonPage-CzVIEgCa.js",
     "/assets/DiditComparisonPage-6-ZGiy8r.css"
   ],
   "src/pages/EndUserIdentityTermsPage.vue": [
-    "/assets/EndUserIdentityTermsPage-BUNHpyYg.js",
+    "/assets/EndUserIdentityTermsPage-DYFElPf2.js",
     "/assets/EndUserIdentityTermsPage-DDdwtwvL.css"
   ],
   "src/pages/EndUserIdentityTermsPage.vue?vue&type=script&setup=true&lang.ts": [
-    "/assets/EndUserIdentityTermsPage-BUNHpyYg.js",
+    "/assets/EndUserIdentityTermsPage-DYFElPf2.js",
     "/assets/EndUserIdentityTermsPage-DDdwtwvL.css"
   ],
   "src/pages/EndUserIdentityTermsPage.vue?vue&type=style&index=0&scoped=be625193&lang.css": [
-    "/assets/EndUserIdentityTermsPage-BUNHpyYg.js",
+    "/assets/EndUserIdentityTermsPage-DYFElPf2.js",
     "/assets/EndUserIdentityTermsPage-DDdwtwvL.css"
   ],
   "src/pages/FintechPage.vue": [
-    "/assets/FintechPage-97gRkT86.js",
+    "/assets/FintechPage-CNFdQwvN.js",
     "/assets/FintechPage-Dp_qHqLc.css"
   ],
   "src/pages/FintechPage.vue?vue&type=script&setup=true&lang.ts": [
-    "/assets/FintechPage-97gRkT86.js",
+    "/assets/FintechPage-CNFdQwvN.js",
     "/assets/FintechPage-Dp_qHqLc.css"
   ],
   "src/pages/FintechPage.vue?vue&type=style&index=0&scoped=2cc0c514&lang.css": [
-    "/assets/FintechPage-97gRkT86.js",
+    "/assets/FintechPage-CNFdQwvN.js",
     "/assets/FintechPage-Dp_qHqLc.css"
   ],
   "src/pages/GlobalPresencePage.vue": [
-    "/assets/GlobalPresencePage-CFnfNtvr.js",
+    "/assets/GlobalPresencePage-Cjb2l33k.js",
     "/assets/GlobalPresencePage-DMvqlniI.css"
   ],
   "src/pages/GlobalPresencePage.vue?vue&type=script&setup=true&lang.ts": [
-    "/assets/GlobalPresencePage-CFnfNtvr.js",
+    "/assets/GlobalPresencePage-Cjb2l33k.js",
     "/assets/GlobalPresencePage-DMvqlniI.css"
   ],
   "src/pages/GlobalPresencePage.vue?vue&type=style&index=0&scoped=53b08cc8&lang.css": [
-    "/assets/GlobalPresencePage-CFnfNtvr.js",
+    "/assets/GlobalPresencePage-Cjb2l33k.js",
     "/assets/GlobalPresencePage-DMvqlniI.css"
   ],
   "src/pages/HomePage.vue": [
-    "/assets/HomePage-30Z3nOKi.js",
+    "/assets/HomePage-Dl5Z9rNh.js",
     "/assets/HomePage-DbUcPXky.css"
   ],
   "src/pages/HomePage.vue?vue&type=script&setup=true&lang.ts": [
-    "/assets/HomePage-30Z3nOKi.js",
+    "/assets/HomePage-Dl5Z9rNh.js",
     "/assets/HomePage-DbUcPXky.css"
   ],
   "src/pages/HomePage.vue?vue&type=style&index=0&scoped=2f80db7a&lang.css": [
-    "/assets/HomePage-30Z3nOKi.js",
+    "/assets/HomePage-Dl5Z9rNh.js",
     "/assets/HomePage-DbUcPXky.css"
   ],
   "src/pages/HowItWorksPage.vue": [
-    "/assets/HowItWorksPage-B1AR9xvu.js",
+    "/assets/HowItWorksPage-Dasiuctg.js",
     "/assets/HowItWorksPage-DzsXoFEd.css"
   ],
   "src/pages/HowItWorksPage.vue?vue&type=script&setup=true&lang.ts": [
-    "/assets/HowItWorksPage-B1AR9xvu.js",
+    "/assets/HowItWorksPage-Dasiuctg.js",
     "/assets/HowItWorksPage-DzsXoFEd.css"
   ],
   "src/pages/HowItWorksPage.vue?vue&type=style&index=0&scoped=d0e43f65&lang.css": [
-    "/assets/HowItWorksPage-B1AR9xvu.js",
+    "/assets/HowItWorksPage-Dasiuctg.js",
     "/assets/HowItWorksPage-DzsXoFEd.css"
   ],
   "src/pages/HyperVergeComparisonPage.vue": [
-    "/assets/HyperVergeComparisonPage-fvBFMTMN.js",
+    "/assets/HyperVergeComparisonPage-ohNsLgwP.js",
     "/assets/HyperVergeComparisonPage-DT-GLo_g.css"
   ],
   "src/pages/HyperVergeComparisonPage.vue?vue&type=script&setup=true&lang.ts": [
-    "/assets/HyperVergeComparisonPage-fvBFMTMN.js",
+    "/assets/HyperVergeComparisonPage-ohNsLgwP.js",
     "/assets/HyperVergeComparisonPage-DT-GLo_g.css"
   ],
   "src/pages/HyperVergeComparisonPage.vue?vue&type=style&index=0&scoped=2d1ec1de&lang.css": [
-    "/assets/HyperVergeComparisonPage-fvBFMTMN.js",
+    "/assets/HyperVergeComparisonPage-ohNsLgwP.js",
     "/assets/HyperVergeComparisonPage-DT-GLo_g.css"
   ],
   "src/pages/IdVerificationPage.vue": [
-    "/assets/IdVerificationPage-BJybKbvz.js",
+    "/assets/IdVerificationPage-CU6IkmPR.js",
     "/assets/IdVerificationPage-DwsmJjy0.css"
   ],
   "src/pages/IdVerificationPage.vue?vue&type=script&setup=true&lang.ts": [
-    "/assets/IdVerificationPage-BJybKbvz.js",
+    "/assets/IdVerificationPage-CU6IkmPR.js",
     "/assets/IdVerificationPage-DwsmJjy0.css"
   ],
   "src/pages/IdVerificationPage.vue?vue&type=style&index=0&scoped=4dcac45b&lang.css": [
-    "/assets/IdVerificationPage-BJybKbvz.js",
+    "/assets/IdVerificationPage-CU6IkmPR.js",
     "/assets/IdVerificationPage-DwsmJjy0.css"
   ],
   "src/pages/IdentityVaultPage.vue": [
-    "/assets/IdentityVaultPage-vsysu6RV.js",
+    "/assets/IdentityVaultPage-D2p33v-n.js",
     "/assets/IdentityVaultPage-CNNLPOwB.css"
   ],
   "src/pages/IdentityVaultPage.vue?vue&type=script&setup=true&lang.ts": [
-    "/assets/IdentityVaultPage-vsysu6RV.js",
+    "/assets/IdentityVaultPage-D2p33v-n.js",
     "/assets/IdentityVaultPage-CNNLPOwB.css"
   ],
   "src/pages/IdentityVaultPage.vue?vue&type=style&index=0&scoped=160a4abf&lang.css": [
-    "/assets/IdentityVaultPage-vsysu6RV.js",
+    "/assets/IdentityVaultPage-D2p33v-n.js",
     "/assets/IdentityVaultPage-CNNLPOwB.css"
   ],
   "src/pages/IndustriesHubPage.vue": [
-    "/assets/IndustriesHubPage-V6T6usVN.js",
+    "/assets/IndustriesHubPage-CoIagcLJ.js",
     "/assets/IndustriesHubPage-D1LuYSV5.css"
   ],
   "src/pages/IndustriesHubPage.vue?vue&type=script&setup=true&lang.ts": [
-    "/assets/IndustriesHubPage-V6T6usVN.js",
+    "/assets/IndustriesHubPage-CoIagcLJ.js",
     "/assets/IndustriesHubPage-D1LuYSV5.css"
   ],
   "src/pages/IndustriesHubPage.vue?vue&type=style&index=0&scoped=c864379c&lang.css": [
-    "/assets/IndustriesHubPage-V6T6usVN.js",
+    "/assets/IndustriesHubPage-CoIagcLJ.js",
     "/assets/IndustriesHubPage-D1LuYSV5.css"
   ],
   "src/pages/IndustriesPage.vue": [
-    "/assets/IndustriesPage-BShK_kDI.js",
+    "/assets/IndustriesPage-C7zMFlKY.js",
     "/assets/IndustriesPage-BsjwSpsa.css"
   ],
   "src/pages/IndustriesPage.vue?vue&type=script&setup=true&lang.ts": [
-    "/assets/IndustriesPage-BShK_kDI.js",
+    "/assets/IndustriesPage-C7zMFlKY.js",
     "/assets/IndustriesPage-BsjwSpsa.css"
   ],
   "src/pages/IndustriesPage.vue?vue&type=style&index=0&scoped=02667f56&lang.css": [
-    "/assets/IndustriesPage-BShK_kDI.js",
+    "/assets/IndustriesPage-C7zMFlKY.js",
     "/assets/IndustriesPage-BsjwSpsa.css"
   ],
   "src/pages/InformationSecurityPage.vue": [
-    "/assets/InformationSecurityPage-BB4dcGPD.js",
+    "/assets/InformationSecurityPage-D_UQU_of.js",
     "/assets/InformationSecurityPage-NYKSyqAM.css"
   ],
   "src/pages/InformationSecurityPage.vue?vue&type=script&setup=true&lang.ts": [
-    "/assets/InformationSecurityPage-BB4dcGPD.js",
+    "/assets/InformationSecurityPage-D_UQU_of.js",
     "/assets/InformationSecurityPage-NYKSyqAM.css"
   ],
   "src/pages/InformationSecurityPage.vue?vue&type=style&index=0&scoped=2d4a3211&lang.css": [
-    "/assets/InformationSecurityPage-BB4dcGPD.js",
+    "/assets/InformationSecurityPage-D_UQU_of.js",
     "/assets/InformationSecurityPage-NYKSyqAM.css"
   ],
   "src/pages/KYBPlatformPage.vue": [
-    "/assets/KYBPlatformPage-Bt50xLs7.js",
+    "/assets/KYBPlatformPage-CkLx3Oes.js",
     "/assets/KYBPlatformPage-DNwPQ9U1.css"
   ],
   "src/pages/KYBPlatformPage.vue?vue&type=script&setup=true&lang.ts": [
-    "/assets/KYBPlatformPage-Bt50xLs7.js",
+    "/assets/KYBPlatformPage-CkLx3Oes.js",
     "/assets/KYBPlatformPage-DNwPQ9U1.css"
   ],
   "src/pages/KYBPlatformPage.vue?vue&type=style&index=0&scoped=68d412fe&lang.css": [
-    "/assets/KYBPlatformPage-Bt50xLs7.js",
+    "/assets/KYBPlatformPage-CkLx3Oes.js",
     "/assets/KYBPlatformPage-DNwPQ9U1.css"
   ],
   "src/pages/LoginFeaturePage.vue": [
-    "/assets/LoginFeaturePage-BEgwnf8F.js",
+    "/assets/LoginFeaturePage-BJa4zovh.js",
     "/assets/LoginFeaturePage-BfToxCvZ.css"
   ],
   "src/pages/LoginFeaturePage.vue?vue&type=script&setup=true&lang.ts": [
-    "/assets/LoginFeaturePage-BEgwnf8F.js",
+    "/assets/LoginFeaturePage-BJa4zovh.js",
     "/assets/LoginFeaturePage-BfToxCvZ.css"
   ],
   "src/pages/LoginFeaturePage.vue?vue&type=style&index=0&scoped=a942f3d8&lang.css": [
-    "/assets/LoginFeaturePage-BEgwnf8F.js",
+    "/assets/LoginFeaturePage-BJa4zovh.js",
     "/assets/LoginFeaturePage-BfToxCvZ.css"
   ],
   "src/pages/MarketplacePage.vue": [
-    "/assets/MarketplacePage-CqUM7E1X.js",
+    "/assets/MarketplacePage-DTcZ_cy_.js",
     "/assets/MarketplacePage-ps-YuHTP.css"
   ],
   "src/pages/MarketplacePage.vue?vue&type=script&setup=true&lang.ts": [
-    "/assets/MarketplacePage-CqUM7E1X.js",
+    "/assets/MarketplacePage-DTcZ_cy_.js",
     "/assets/MarketplacePage-ps-YuHTP.css"
   ],
   "src/pages/MarketplacePage.vue?vue&type=style&index=0&scoped=f671cd01&lang.css": [
-    "/assets/MarketplacePage-CqUM7E1X.js",
+    "/assets/MarketplacePage-DTcZ_cy_.js",
     "/assets/MarketplacePage-ps-YuHTP.css"
   ],
   "src/pages/MasterServiceAgreementPage.vue": [
-    "/assets/MasterServiceAgreementPage-BD-EVXs7.js",
+    "/assets/MasterServiceAgreementPage--Cupd8pj.js",
     "/assets/MasterServiceAgreementPage-8j3vcNrW.css"
   ],
   "src/pages/MasterServiceAgreementPage.vue?vue&type=script&setup=true&lang.ts": [
-    "/assets/MasterServiceAgreementPage-BD-EVXs7.js",
+    "/assets/MasterServiceAgreementPage--Cupd8pj.js",
     "/assets/MasterServiceAgreementPage-8j3vcNrW.css"
   ],
   "src/pages/MasterServiceAgreementPage.vue?vue&type=style&index=0&scoped=be2f80cf&lang.css": [
-    "/assets/MasterServiceAgreementPage-BD-EVXs7.js",
+    "/assets/MasterServiceAgreementPage--Cupd8pj.js",
     "/assets/MasterServiceAgreementPage-8j3vcNrW.css"
   ],
   "src/pages/NotFoundPage.vue": [
@@ -5708,103 +5708,103 @@
     "/assets/NotFoundPage-BOSC92MO.js"
   ],
   "src/pages/NotabeneComparisonPage.vue": [
-    "/assets/NotabeneComparisonPage-BYJkEa0X.js",
+    "/assets/NotabeneComparisonPage-CYrNP7mR.js",
     "/assets/NotabeneComparisonPage-B0xvFakZ.css"
   ],
   "src/pages/NotabeneComparisonPage.vue?vue&type=script&setup=true&lang.ts": [
-    "/assets/NotabeneComparisonPage-BYJkEa0X.js",
+    "/assets/NotabeneComparisonPage-CYrNP7mR.js",
     "/assets/NotabeneComparisonPage-B0xvFakZ.css"
   ],
   "src/pages/NotabeneComparisonPage.vue?vue&type=style&index=0&scoped=9835beee&lang.css": [
-    "/assets/NotabeneComparisonPage-BYJkEa0X.js",
+    "/assets/NotabeneComparisonPage-CYrNP7mR.js",
     "/assets/NotabeneComparisonPage-B0xvFakZ.css"
   ],
   "src/pages/OnePagerPage.vue": [
-    "/assets/OnePagerPage-VY_7ladl.js",
+    "/assets/OnePagerPage-DRZ9zXhi.js",
     "/assets/OnePagerPage-BM9qHgJr.css"
   ],
   "src/pages/OnePagerPage.vue?vue&type=script&setup=true&lang.ts": [
-    "/assets/OnePagerPage-VY_7ladl.js",
+    "/assets/OnePagerPage-DRZ9zXhi.js",
     "/assets/OnePagerPage-BM9qHgJr.css"
   ],
   "src/pages/OnePagerPage.vue?vue&type=style&index=0&scoped=9d872e9a&lang.css": [
-    "/assets/OnePagerPage-VY_7ladl.js",
+    "/assets/OnePagerPage-DRZ9zXhi.js",
     "/assets/OnePagerPage-BM9qHgJr.css"
   ],
   "src/pages/OnePagerPrintPage.vue": [
-    "/assets/OnePagerPrintPage-MQKDdMIJ.js",
+    "/assets/OnePagerPrintPage-CqRm-q0F.js",
     "/assets/OnePagerPrintPage-BwsJCmFI.css"
   ],
   "src/pages/OnePagerPrintPage.vue?vue&type=script&setup=true&lang.ts": [
-    "/assets/OnePagerPrintPage-MQKDdMIJ.js",
+    "/assets/OnePagerPrintPage-CqRm-q0F.js",
     "/assets/OnePagerPrintPage-BwsJCmFI.css"
   ],
   "src/pages/OnePagerPrintPage.vue?vue&type=style&index=0&lang.css": [
-    "/assets/OnePagerPrintPage-MQKDdMIJ.js",
+    "/assets/OnePagerPrintPage-CqRm-q0F.js",
     "/assets/OnePagerPrintPage-BwsJCmFI.css"
   ],
   "src/pages/OnePagerPrintPage.vue?vue&type=style&index=1&scoped=8da60dee&lang.css": [
-    "/assets/OnePagerPrintPage-MQKDdMIJ.js",
+    "/assets/OnePagerPrintPage-CqRm-q0F.js",
     "/assets/OnePagerPrintPage-BwsJCmFI.css"
   ],
   "src/pages/PersonaComparisonPage.vue": [
-    "/assets/PersonaComparisonPage-Dxtu8IKp.js",
+    "/assets/PersonaComparisonPage-B-9D1K0G.js",
     "/assets/PersonaComparisonPage-CyfrHt6L.css"
   ],
   "src/pages/PersonaComparisonPage.vue?vue&type=script&setup=true&lang.ts": [
-    "/assets/PersonaComparisonPage-Dxtu8IKp.js",
+    "/assets/PersonaComparisonPage-B-9D1K0G.js",
     "/assets/PersonaComparisonPage-CyfrHt6L.css"
   ],
   "src/pages/PersonaComparisonPage.vue?vue&type=style&index=0&scoped=5ada6865&lang.css": [
-    "/assets/PersonaComparisonPage-Dxtu8IKp.js",
+    "/assets/PersonaComparisonPage-B-9D1K0G.js",
     "/assets/PersonaComparisonPage-CyfrHt6L.css"
   ],
   "src/pages/PlatformPage.vue": [
-    "/assets/PlatformPage-GUHTGHi_.js",
+    "/assets/PlatformPage-CwxaU7c8.js",
     "/assets/PlatformPage-DkCeuJMe.css"
   ],
   "src/pages/PlatformPage.vue?vue&type=script&setup=true&lang.ts": [
-    "/assets/PlatformPage-GUHTGHi_.js",
+    "/assets/PlatformPage-CwxaU7c8.js",
     "/assets/PlatformPage-DkCeuJMe.css"
   ],
   "src/pages/PlatformPage.vue?vue&type=style&index=0&scoped=9df0832a&lang.css": [
-    "/assets/PlatformPage-GUHTGHi_.js",
+    "/assets/PlatformPage-CwxaU7c8.js",
     "/assets/PlatformPage-DkCeuJMe.css"
   ],
   "src/pages/PolygonIdComparisonPage.vue": [
-    "/assets/PolygonIdComparisonPage-DLoB-R5Z.js",
+    "/assets/PolygonIdComparisonPage-B9m-g-mu.js",
     "/assets/PolygonIdComparisonPage-BEd4L-26.css"
   ],
   "src/pages/PolygonIdComparisonPage.vue?vue&type=script&setup=true&lang.ts": [
-    "/assets/PolygonIdComparisonPage-DLoB-R5Z.js",
+    "/assets/PolygonIdComparisonPage-B9m-g-mu.js",
     "/assets/PolygonIdComparisonPage-BEd4L-26.css"
   ],
   "src/pages/PolygonIdComparisonPage.vue?vue&type=style&index=0&scoped=e84ec319&lang.css": [
-    "/assets/PolygonIdComparisonPage-DLoB-R5Z.js",
+    "/assets/PolygonIdComparisonPage-B9m-g-mu.js",
     "/assets/PolygonIdComparisonPage-BEd4L-26.css"
   ],
   "src/pages/PricingPage.vue": [
-    "/assets/PricingPage-qF5psFT5.js",
+    "/assets/PricingPage-CytbgPoo.js",
     "/assets/PricingPage-DUStdB8m.css"
   ],
   "src/pages/PricingPage.vue?vue&type=script&setup=true&lang.ts": [
-    "/assets/PricingPage-qF5psFT5.js",
+    "/assets/PricingPage-CytbgPoo.js",
     "/assets/PricingPage-DUStdB8m.css"
   ],
   "src/pages/PricingPage.vue?vue&type=style&index=0&scoped=a5c9faff&lang.css": [
-    "/assets/PricingPage-qF5psFT5.js",
+    "/assets/PricingPage-CytbgPoo.js",
     "/assets/PricingPage-DUStdB8m.css"
   ],
   "src/pages/PrivacyPolicyPage.vue": [
-    "/assets/PrivacyPolicyPage-BuQWGoVJ.js",
+    "/assets/PrivacyPolicyPage--x1EtCf1.js",
     "/assets/PrivacyPolicyPage-MHDiukHc.css"
   ],
   "src/pages/PrivacyPolicyPage.vue?vue&type=script&setup=true&lang.ts": [
-    "/assets/PrivacyPolicyPage-BuQWGoVJ.js",
+    "/assets/PrivacyPolicyPage--x1EtCf1.js",
     "/assets/PrivacyPolicyPage-MHDiukHc.css"
   ],
   "src/pages/PrivacyPolicyPage.vue?vue&type=style&index=0&scoped=64f6b5ca&lang.css": [
-    "/assets/PrivacyPolicyPage-BuQWGoVJ.js",
+    "/assets/PrivacyPolicyPage--x1EtCf1.js",
     "/assets/PrivacyPolicyPage-MHDiukHc.css"
   ],
   "src/pages/ResourcesPage.vue": [
@@ -5814,315 +5814,315 @@
     "/assets/ResourcesPage-BZ2-5bFx.js"
   ],
   "src/pages/SelectiveDisclosurePage.vue": [
-    "/assets/SelectiveDisclosurePage-CubmqWyf.js",
+    "/assets/SelectiveDisclosurePage-F16c81T3.js",
     "/assets/SelectiveDisclosurePage-2vjbmh2g.css"
   ],
   "src/pages/SelectiveDisclosurePage.vue?vue&type=script&setup=true&lang.ts": [
-    "/assets/SelectiveDisclosurePage-CubmqWyf.js",
+    "/assets/SelectiveDisclosurePage-F16c81T3.js",
     "/assets/SelectiveDisclosurePage-2vjbmh2g.css"
   ],
   "src/pages/SelectiveDisclosurePage.vue?vue&type=style&index=0&scoped=b5fe2565&lang.css": [
-    "/assets/SelectiveDisclosurePage-CubmqWyf.js",
+    "/assets/SelectiveDisclosurePage-F16c81T3.js",
     "/assets/SelectiveDisclosurePage-2vjbmh2g.css"
   ],
   "src/pages/ServiceLevelAgreementPage.vue": [
-    "/assets/ServiceLevelAgreementPage-DPNRvqOa.js",
+    "/assets/ServiceLevelAgreementPage-BBAaYMsU.js",
     "/assets/ServiceLevelAgreementPage-b1-ffNBd.css"
   ],
   "src/pages/ServiceLevelAgreementPage.vue?vue&type=script&setup=true&lang.ts": [
-    "/assets/ServiceLevelAgreementPage-DPNRvqOa.js",
+    "/assets/ServiceLevelAgreementPage-BBAaYMsU.js",
     "/assets/ServiceLevelAgreementPage-b1-ffNBd.css"
   ],
   "src/pages/ServiceLevelAgreementPage.vue?vue&type=style&index=0&scoped=c5a9b7c0&lang.css": [
-    "/assets/ServiceLevelAgreementPage-DPNRvqOa.js",
+    "/assets/ServiceLevelAgreementPage-BBAaYMsU.js",
     "/assets/ServiceLevelAgreementPage-b1-ffNBd.css"
   ],
   "src/pages/ShuftiProComparisonPage.vue": [
-    "/assets/ShuftiProComparisonPage-BxqRA2nC.js",
+    "/assets/ShuftiProComparisonPage-CNFgtbWh.js",
     "/assets/ShuftiProComparisonPage-Dyz5hyHe.css"
   ],
   "src/pages/ShuftiProComparisonPage.vue?vue&type=script&setup=true&lang.ts": [
-    "/assets/ShuftiProComparisonPage-BxqRA2nC.js",
+    "/assets/ShuftiProComparisonPage-CNFgtbWh.js",
     "/assets/ShuftiProComparisonPage-Dyz5hyHe.css"
   ],
   "src/pages/ShuftiProComparisonPage.vue?vue&type=style&index=0&scoped=64b6aff1&lang.css": [
-    "/assets/ShuftiProComparisonPage-BxqRA2nC.js",
+    "/assets/ShuftiProComparisonPage-CNFgtbWh.js",
     "/assets/ShuftiProComparisonPage-Dyz5hyHe.css"
   ],
   "src/pages/SignzyComparisonPage.vue": [
-    "/assets/SignzyComparisonPage-CASLdNb7.js",
+    "/assets/SignzyComparisonPage-Crkyn4_x.js",
     "/assets/SignzyComparisonPage-D5XEraL6.css"
   ],
   "src/pages/SignzyComparisonPage.vue?vue&type=script&setup=true&lang.ts": [
-    "/assets/SignzyComparisonPage-CASLdNb7.js",
+    "/assets/SignzyComparisonPage-Crkyn4_x.js",
     "/assets/SignzyComparisonPage-D5XEraL6.css"
   ],
   "src/pages/SignzyComparisonPage.vue?vue&type=style&index=0&scoped=075d5973&lang.css": [
-    "/assets/SignzyComparisonPage-CASLdNb7.js",
+    "/assets/SignzyComparisonPage-Crkyn4_x.js",
     "/assets/SignzyComparisonPage-D5XEraL6.css"
   ],
   "src/pages/SolutionsPage.vue": [
-    "/assets/SolutionsPage-B4as8rQA.js",
+    "/assets/SolutionsPage-BSil-tXZ.js",
     "/assets/SolutionsPage-CFDcBvmA.css"
   ],
   "src/pages/SolutionsPage.vue?vue&type=script&setup=true&lang.ts": [
-    "/assets/SolutionsPage-B4as8rQA.js",
+    "/assets/SolutionsPage-BSil-tXZ.js",
     "/assets/SolutionsPage-CFDcBvmA.css"
   ],
   "src/pages/SolutionsPage.vue?vue&type=style&index=0&scoped=6e6b25ea&lang.css": [
-    "/assets/SolutionsPage-B4as8rQA.js",
+    "/assets/SolutionsPage-BSil-tXZ.js",
     "/assets/SolutionsPage-CFDcBvmA.css"
   ],
   "src/pages/SumsubComparisonPage.vue": [
-    "/assets/SumsubComparisonPage-B6BsZk-w.js",
+    "/assets/SumsubComparisonPage-CiDZLPdF.js",
     "/assets/SumsubComparisonPage-B4tKJqD4.css"
   ],
   "src/pages/SumsubComparisonPage.vue?vue&type=script&setup=true&lang.ts": [
-    "/assets/SumsubComparisonPage-B6BsZk-w.js",
+    "/assets/SumsubComparisonPage-CiDZLPdF.js",
     "/assets/SumsubComparisonPage-B4tKJqD4.css"
   ],
   "src/pages/SumsubComparisonPage.vue?vue&type=style&index=0&scoped=71bdbe89&lang.css": [
-    "/assets/SumsubComparisonPage-B6BsZk-w.js",
+    "/assets/SumsubComparisonPage-CiDZLPdF.js",
     "/assets/SumsubComparisonPage-B4tKJqD4.css"
   ],
   "src/pages/TermsPage.vue": [
-    "/assets/TermsPage-4pVFupNx.js",
+    "/assets/TermsPage-BnSCCvOU.js",
     "/assets/TermsPage-BXFZn97t.css"
   ],
   "src/pages/TermsPage.vue?vue&type=script&setup=true&lang.ts": [
-    "/assets/TermsPage-4pVFupNx.js",
+    "/assets/TermsPage-BnSCCvOU.js",
     "/assets/TermsPage-BXFZn97t.css"
   ],
   "src/pages/TermsPage.vue?vue&type=style&index=0&scoped=7b1c03d5&lang.css": [
-    "/assets/TermsPage-4pVFupNx.js",
+    "/assets/TermsPage-BnSCCvOU.js",
     "/assets/TermsPage-BXFZn97t.css"
   ],
   "src/pages/TransactionMonitoringPage.vue": [
-    "/assets/TransactionMonitoringPage-CArunq-K.js",
+    "/assets/TransactionMonitoringPage-AN2-7DSd.js",
     "/assets/TransactionMonitoringPage-BnOg38XQ.css"
   ],
   "src/pages/TransactionMonitoringPage.vue?vue&type=script&setup=true&lang.ts": [
-    "/assets/TransactionMonitoringPage-CArunq-K.js",
+    "/assets/TransactionMonitoringPage-AN2-7DSd.js",
     "/assets/TransactionMonitoringPage-BnOg38XQ.css"
   ],
   "src/pages/TransactionMonitoringPage.vue?vue&type=style&index=0&scoped=850b1607&lang.css": [
-    "/assets/TransactionMonitoringPage-CArunq-K.js",
+    "/assets/TransactionMonitoringPage-AN2-7DSd.js",
     "/assets/TransactionMonitoringPage-BnOg38XQ.css"
   ],
   "src/pages/VeriffComparisonPage.vue": [
-    "/assets/VeriffComparisonPage-CE0ZsXkF.js",
+    "/assets/VeriffComparisonPage-DGXOYY-g.js",
     "/assets/VeriffComparisonPage-Dwxg9ney.css"
   ],
   "src/pages/VeriffComparisonPage.vue?vue&type=script&setup=true&lang.ts": [
-    "/assets/VeriffComparisonPage-CE0ZsXkF.js",
+    "/assets/VeriffComparisonPage-DGXOYY-g.js",
     "/assets/VeriffComparisonPage-Dwxg9ney.css"
   ],
   "src/pages/VeriffComparisonPage.vue?vue&type=style&index=0&scoped=7038ed29&lang.css": [
-    "/assets/VeriffComparisonPage-CE0ZsXkF.js",
+    "/assets/VeriffComparisonPage-DGXOYY-g.js",
     "/assets/VeriffComparisonPage-Dwxg9ney.css"
   ],
   "src/pages/VerifiableCredentialsPage.vue": [
-    "/assets/VerifiableCredentialsPage-g8hrgx36.js",
+    "/assets/VerifiableCredentialsPage-BjBTuDct.js",
     "/assets/VerifiableCredentialsPage-D0l_LkBn.css"
   ],
   "src/pages/VerifiableCredentialsPage.vue?vue&type=script&setup=true&lang.ts": [
-    "/assets/VerifiableCredentialsPage-g8hrgx36.js",
+    "/assets/VerifiableCredentialsPage-BjBTuDct.js",
     "/assets/VerifiableCredentialsPage-D0l_LkBn.css"
   ],
   "src/pages/VerifiableCredentialsPage.vue?vue&type=style&index=0&scoped=73e38103&lang.css": [
-    "/assets/VerifiableCredentialsPage-g8hrgx36.js",
+    "/assets/VerifiableCredentialsPage-BjBTuDct.js",
     "/assets/VerifiableCredentialsPage-D0l_LkBn.css"
   ],
   "src/pages/VerificationPrivacyNoticePage.vue": [
-    "/assets/VerificationPrivacyNoticePage-DhGLxFHV.js",
+    "/assets/VerificationPrivacyNoticePage-2M3avSFW.js",
     "/assets/VerificationPrivacyNoticePage-DtRYH7mt.css"
   ],
   "src/pages/VerificationPrivacyNoticePage.vue?vue&type=script&setup=true&lang.ts": [
-    "/assets/VerificationPrivacyNoticePage-DhGLxFHV.js",
+    "/assets/VerificationPrivacyNoticePage-2M3avSFW.js",
     "/assets/VerificationPrivacyNoticePage-DtRYH7mt.css"
   ],
   "src/pages/VerificationPrivacyNoticePage.vue?vue&type=style&index=0&scoped=cd1a06d7&lang.css": [
-    "/assets/VerificationPrivacyNoticePage-DhGLxFHV.js",
+    "/assets/VerificationPrivacyNoticePage-2M3avSFW.js",
     "/assets/VerificationPrivacyNoticePage-DtRYH7mt.css"
   ],
   "src/pages/VsHubPage.vue": [
-    "/assets/VsHubPage-D9hs2S5Z.js",
+    "/assets/VsHubPage-Cg2JRHZJ.js",
     "/assets/VsHubPage-BCVIRYAB.css"
   ],
   "src/pages/VsHubPage.vue?vue&type=script&setup=true&lang.ts": [
-    "/assets/VsHubPage-D9hs2S5Z.js",
+    "/assets/VsHubPage-Cg2JRHZJ.js",
     "/assets/VsHubPage-BCVIRYAB.css"
   ],
   "src/pages/VsHubPage.vue?vue&type=style&index=0&scoped=29834e60&lang.css": [
-    "/assets/VsHubPage-D9hs2S5Z.js",
+    "/assets/VsHubPage-Cg2JRHZJ.js",
     "/assets/VsHubPage-BCVIRYAB.css"
   ],
   "src/pages/WebsiteTermsPage.vue": [
-    "/assets/WebsiteTermsPage-DBu8OuVJ.js",
+    "/assets/WebsiteTermsPage-CWgPu5K8.js",
     "/assets/WebsiteTermsPage-Dm7z1siZ.css"
   ],
   "src/pages/WebsiteTermsPage.vue?vue&type=script&setup=true&lang.ts": [
-    "/assets/WebsiteTermsPage-DBu8OuVJ.js",
+    "/assets/WebsiteTermsPage-CWgPu5K8.js",
     "/assets/WebsiteTermsPage-Dm7z1siZ.css"
   ],
   "src/pages/WebsiteTermsPage.vue?vue&type=style&index=0&scoped=c555a81b&lang.css": [
-    "/assets/WebsiteTermsPage-DBu8OuVJ.js",
+    "/assets/WebsiteTermsPage-CWgPu5K8.js",
     "/assets/WebsiteTermsPage-Dm7z1siZ.css"
   ],
   "src/pages/WhiteLabelPage.vue": [
-    "/assets/WhiteLabelPage-BUP4apOT.js",
+    "/assets/WhiteLabelPage-DT-f6D3W.js",
     "/assets/WhiteLabelPage-DuP7uJiM.css"
   ],
   "src/pages/WhiteLabelPage.vue?vue&type=script&setup=true&lang.ts": [
-    "/assets/WhiteLabelPage-BUP4apOT.js",
+    "/assets/WhiteLabelPage-DT-f6D3W.js",
     "/assets/WhiteLabelPage-DuP7uJiM.css"
   ],
   "src/pages/WhiteLabelPage.vue?vue&type=style&index=0&scoped=75cefe2f&lang.css": [
-    "/assets/WhiteLabelPage-BUP4apOT.js",
+    "/assets/WhiteLabelPage-DT-f6D3W.js",
     "/assets/WhiteLabelPage-DuP7uJiM.css"
   ],
   "src/pages/ZypheComparisonPage.vue": [
-    "/assets/ZypheComparisonPage-3KydcnBI.js",
+    "/assets/ZypheComparisonPage-B4Pv31vY.js",
     "/assets/ZypheComparisonPage-C3vMHeuP.css"
   ],
   "src/pages/ZypheComparisonPage.vue?vue&type=script&setup=true&lang.ts": [
-    "/assets/ZypheComparisonPage-3KydcnBI.js",
+    "/assets/ZypheComparisonPage-B4Pv31vY.js",
     "/assets/ZypheComparisonPage-C3vMHeuP.css"
   ],
   "src/pages/ZypheComparisonPage.vue?vue&type=style&index=0&scoped=8194cd21&lang.css": [
-    "/assets/ZypheComparisonPage-3KydcnBI.js",
+    "/assets/ZypheComparisonPage-B4Pv31vY.js",
     "/assets/ZypheComparisonPage-C3vMHeuP.css"
   ],
   "src/pages/solutions/AadhaarVerificationPage.vue": [
-    "/assets/AadhaarVerificationPage-B494bVFH.js",
+    "/assets/AadhaarVerificationPage-Cs_reje4.js",
     "/assets/AadhaarVerificationPage-CEDbjAt2.css"
   ],
   "src/pages/solutions/AadhaarVerificationPage.vue?vue&type=script&setup=true&lang.ts": [
-    "/assets/AadhaarVerificationPage-B494bVFH.js",
+    "/assets/AadhaarVerificationPage-Cs_reje4.js",
     "/assets/AadhaarVerificationPage-CEDbjAt2.css"
   ],
   "src/pages/solutions/AadhaarVerificationPage.vue?vue&type=style&index=0&scoped=0bd318bc&lang.css": [
-    "/assets/AadhaarVerificationPage-B494bVFH.js",
+    "/assets/AadhaarVerificationPage-Cs_reje4.js",
     "/assets/AadhaarVerificationPage-CEDbjAt2.css"
   ],
   "src/pages/solutions/AccountTakeoverPage.vue": [
-    "/assets/AccountTakeoverPage-xytP3D_j.js"
+    "/assets/AccountTakeoverPage-YHAH8uyD.js"
   ],
   "src/pages/solutions/AccountTakeoverPage.vue?vue&type=script&setup=true&lang.ts": [
-    "/assets/AccountTakeoverPage-xytP3D_j.js"
+    "/assets/AccountTakeoverPage-YHAH8uyD.js"
   ],
   "src/pages/solutions/AgeVerificationPage.vue": [
-    "/assets/AgeVerificationPage-B-4MLT19.js",
+    "/assets/AgeVerificationPage-Dzm0YtSd.js",
     "/assets/AgeVerificationPage-Dz8UmYIa.css"
   ],
   "src/pages/solutions/AgeVerificationPage.vue?vue&type=script&setup=true&lang.ts": [
-    "/assets/AgeVerificationPage-B-4MLT19.js",
+    "/assets/AgeVerificationPage-Dzm0YtSd.js",
     "/assets/AgeVerificationPage-Dz8UmYIa.css"
   ],
   "src/pages/solutions/AgeVerificationPage.vue?vue&type=style&index=0&scoped=67adba70&lang.css": [
-    "/assets/AgeVerificationPage-B-4MLT19.js",
+    "/assets/AgeVerificationPage-Dzm0YtSd.js",
     "/assets/AgeVerificationPage-Dz8UmYIa.css"
   ],
   "src/pages/solutions/Biometric2faPage.vue": [
-    "/assets/Biometric2faPage-CCIjFkEQ.js"
+    "/assets/Biometric2faPage-teFh776r.js"
   ],
   "src/pages/solutions/Biometric2faPage.vue?vue&type=script&setup=true&lang.ts": [
-    "/assets/Biometric2faPage-CCIjFkEQ.js"
+    "/assets/Biometric2faPage-teFh776r.js"
   ],
   "src/pages/solutions/BsaSarWorkflowPage.vue": [
-    "/assets/BsaSarWorkflowPage-C0IdI2mO.js"
+    "/assets/BsaSarWorkflowPage-LATgh5CX.js"
   ],
   "src/pages/solutions/BsaSarWorkflowPage.vue?vue&type=script&setup=true&lang.ts": [
-    "/assets/BsaSarWorkflowPage-C0IdI2mO.js"
+    "/assets/BsaSarWorkflowPage-LATgh5CX.js"
   ],
   "src/pages/solutions/CryptoOnrampKycKytPage.vue": [
-    "/assets/CryptoOnrampKycKytPage-B8zCFtWo.js"
+    "/assets/CryptoOnrampKycKytPage-CzAIyiON.js"
   ],
   "src/pages/solutions/CryptoOnrampKycKytPage.vue?vue&type=script&setup=true&lang.ts": [
-    "/assets/CryptoOnrampKycKytPage-B8zCFtWo.js"
+    "/assets/CryptoOnrampKycKytPage-CzAIyiON.js"
   ],
   "src/pages/solutions/CryptoTravelRulePage.vue": [
-    "/assets/CryptoTravelRulePage-B4ZLEYGx.js"
+    "/assets/CryptoTravelRulePage-CYoIdG8X.js"
   ],
   "src/pages/solutions/CryptoTravelRulePage.vue?vue&type=script&setup=true&lang.ts": [
-    "/assets/CryptoTravelRulePage-B4ZLEYGx.js"
+    "/assets/CryptoTravelRulePage-CYoIdG8X.js"
   ],
   "src/pages/solutions/FullKycOnboardingPage.vue": [
-    "/assets/FullKycOnboardingPage-4_qrFaxE.js"
+    "/assets/FullKycOnboardingPage-P1KdvvtY.js"
   ],
   "src/pages/solutions/FullKycOnboardingPage.vue?vue&type=script&setup=true&lang.ts": [
-    "/assets/FullKycOnboardingPage-4_qrFaxE.js"
+    "/assets/FullKycOnboardingPage-P1KdvvtY.js"
   ],
   "src/pages/solutions/IgamingResponsibleGamingPage.vue": [
-    "/assets/IgamingResponsibleGamingPage-BqkJsg1z.js"
+    "/assets/IgamingResponsibleGamingPage-ChRDn44V.js"
   ],
   "src/pages/solutions/IgamingResponsibleGamingPage.vue?vue&type=script&setup=true&lang.ts": [
-    "/assets/IgamingResponsibleGamingPage-BqkJsg1z.js"
+    "/assets/IgamingResponsibleGamingPage-ChRDn44V.js"
   ],
   "src/pages/solutions/MagicLinkKYCPage.vue": [
-    "/assets/MagicLinkKYCPage-CVk58xmr.js",
+    "/assets/MagicLinkKYCPage-BK_so7Rs.js",
     "/assets/MagicLinkKYCPage-DRZ7DfPC.css"
   ],
   "src/pages/solutions/MagicLinkKYCPage.vue?vue&type=script&setup=true&lang.ts": [
-    "/assets/MagicLinkKYCPage-CVk58xmr.js",
+    "/assets/MagicLinkKYCPage-BK_so7Rs.js",
     "/assets/MagicLinkKYCPage-DRZ7DfPC.css"
   ],
   "src/pages/solutions/MagicLinkKYCPage.vue?vue&type=style&index=0&scoped=4f128246&lang.css": [
-    "/assets/MagicLinkKYCPage-CVk58xmr.js",
+    "/assets/MagicLinkKYCPage-BK_so7Rs.js",
     "/assets/MagicLinkKYCPage-DRZ7DfPC.css"
   ],
   "src/pages/solutions/MarketplaceSellerKybPage.vue": [
-    "/assets/MarketplaceSellerKybPage-BIFn_O_N.js"
+    "/assets/MarketplaceSellerKybPage-CN4ULPQq.js"
   ],
   "src/pages/solutions/MarketplaceSellerKybPage.vue?vue&type=script&setup=true&lang.ts": [
-    "/assets/MarketplaceSellerKybPage-BIFn_O_N.js"
+    "/assets/MarketplaceSellerKybPage-CN4ULPQq.js"
   ],
   "src/pages/solutions/MicaCryptoUserVerificationPage.vue": [
-    "/assets/MicaCryptoUserVerificationPage-BZwJpu7L.js"
+    "/assets/MicaCryptoUserVerificationPage-DAt1FRQn.js"
   ],
   "src/pages/solutions/MicaCryptoUserVerificationPage.vue?vue&type=script&setup=true&lang.ts": [
-    "/assets/MicaCryptoUserVerificationPage-BZwJpu7L.js"
+    "/assets/MicaCryptoUserVerificationPage-DAt1FRQn.js"
   ],
   "src/pages/solutions/OneVotePerPersonPage.vue": [
-    "/assets/OneVotePerPersonPage-CvSXJJX0.js"
+    "/assets/OneVotePerPersonPage-CRzuIiaK.js"
   ],
   "src/pages/solutions/OneVotePerPersonPage.vue?vue&type=script&setup=true&lang.ts": [
-    "/assets/OneVotePerPersonPage-CvSXJJX0.js"
+    "/assets/OneVotePerPersonPage-CRzuIiaK.js"
   ],
   "src/pages/solutions/PanVerificationPage.vue": [
-    "/assets/PanVerificationPage-DnYShttK.js",
+    "/assets/PanVerificationPage-E8G2hlkS.js",
     "/assets/PanVerificationPage-ViRHuK8W.css"
   ],
   "src/pages/solutions/PanVerificationPage.vue?vue&type=script&setup=true&lang.ts": [
-    "/assets/PanVerificationPage-DnYShttK.js",
+    "/assets/PanVerificationPage-E8G2hlkS.js",
     "/assets/PanVerificationPage-ViRHuK8W.css"
   ],
   "src/pages/solutions/PanVerificationPage.vue?vue&type=style&index=0&scoped=fd51e7a4&lang.css": [
-    "/assets/PanVerificationPage-DnYShttK.js",
+    "/assets/PanVerificationPage-E8G2hlkS.js",
     "/assets/PanVerificationPage-ViRHuK8W.css"
   ],
   "src/pages/solutions/ReusableKYCPage.vue": [
-    "/assets/ReusableKYCPage-CdePxiTb.js",
+    "/assets/ReusableKYCPage-Cwv7nyDK.js",
     "/assets/ReusableKYCPage-BHE0A2-o.css"
   ],
   "src/pages/solutions/ReusableKYCPage.vue?vue&type=script&setup=true&lang.ts": [
-    "/assets/ReusableKYCPage-CdePxiTb.js",
+    "/assets/ReusableKYCPage-Cwv7nyDK.js",
     "/assets/ReusableKYCPage-BHE0A2-o.css"
   ],
   "src/pages/solutions/ReusableKYCPage.vue?vue&type=style&index=0&scoped=6ac22482&lang.css": [
-    "/assets/ReusableKYCPage-CdePxiTb.js",
+    "/assets/ReusableKYCPage-Cwv7nyDK.js",
     "/assets/ReusableKYCPage-BHE0A2-o.css"
   ],
   "src/pages/solutions/VerifiedAIHumanPage.vue": [
-    "/assets/VerifiedAIHumanPage-TqRJuxQB.js",
+    "/assets/VerifiedAIHumanPage-DRoMUPz-.js",
     "/assets/VerifiedAIHumanPage-CygWprsW.css"
   ],
   "src/pages/solutions/VerifiedAIHumanPage.vue?vue&type=script&setup=true&lang.ts": [
-    "/assets/VerifiedAIHumanPage-TqRJuxQB.js",
+    "/assets/VerifiedAIHumanPage-DRoMUPz-.js",
     "/assets/VerifiedAIHumanPage-CygWprsW.css"
   ],
   "src/pages/solutions/VerifiedAIHumanPage.vue?vue&type=style&index=0&scoped=a59f8c60&lang.css": [
-    "/assets/VerifiedAIHumanPage-TqRJuxQB.js",
+    "/assets/VerifiedAIHumanPage-DRoMUPz-.js",
     "/assets/VerifiedAIHumanPage-CygWprsW.css"
   ]
 }
